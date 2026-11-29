@@ -1,0 +1,8 @@
+[
+  { "id": 1, "name": "Laptop HP",  "category": "Informatique", "description": "16 Go RAM, SSD 512 Go" },
+  { "id": 2, "name": "iPhone 15", "price": 15000, "category": "Téléphonie", "description": "Smartphone dernière génération" },
+  { "id": 3, "name": "Casque JBL", "price": 800.5, "category": "Audio", "description": "Casque sans fil Bluetooth" },
+  { "id": 4, "name": "Clavier Logitech", "price": 450, "category": "Informatique", "description": "Clavier mécanique sans fil" },
+  { "id": 5, "name": "Samsung Galaxy S24", "price": 11000, "category": "Téléphonie", "description": "Écran AMOLED 6,2 pouces" },
+  { "id": 6, "name": "Enceinte Bose", "price": 2500, "category": "Audio", "description": "Enceinte portable étanche" }
+]
